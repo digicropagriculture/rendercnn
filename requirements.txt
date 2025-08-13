@@ -1,0 +1,8 @@
+Flask
+ultralytics
+opencv-python-headless
+numpy
+pandas
+matplotlib
+torch
+torchvision

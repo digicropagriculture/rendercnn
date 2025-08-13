@@ -1,0 +1,52 @@
+{
+    "timestamp": "2025-05-07T20:40:12.975987",
+    "location": "Nashik, Maharashtra, India",
+    "readings": {
+        "soil_parameters": {
+            "nitrogen_ppm": 18.5,
+            "phosphorus_ppm": 22.4,
+            "potassium_ppm": 175.8,
+            "soil_moisture": 0.21,
+            "soil_ph": 7.8
+        },
+        "weather_parameters": {
+            "temperature_c": 32.5,
+            "humidity_pct": 43.2,
+            "light_intensity_lux": 86500
+        }
+    },
+    "optimal_ranges_maharashtra": {
+        "nitrogen_ppm": [
+            25,
+            45
+        ],
+        "phosphorus_ppm": [
+            20,
+            40
+        ],
+        "potassium_ppm": [
+            150,
+            250
+        ],
+        "soil_moisture": [
+            0.25,
+            0.35
+        ],
+        "soil_ph": [
+            6.0,
+            7.2
+        ],
+        "temperature_c": [
+            25,
+            35
+        ],
+        "humidity_pct": [
+            50,
+            75
+        ],
+        "light_intensity_lux": [
+            40000,
+            80000
+        ]
+    }
+}
